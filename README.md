@@ -25,6 +25,7 @@ setup notes so you know what you are copying before you click.
 | Template | What it runs | Copy | Details |
 |---|---|---|---|
 | **Customer Success Hub** | Usage-based health, renewals, churn / expansion revenue, commercial scorecard, ready-to-run automations | [🇬🇧 EN](#) · [🇻🇳 VI](#) | [Open](templates/customer-success-hub) |
+| **Customer Onboarding Tracker** _(draft)_ | Kickoff to go-live: playbook milestones, tasks, blockers, time-to-value, handover to CS | [🇬🇧 EN](#) · [🇻🇳 VI](#) | [Open](templates/customer-onboarding-tracker) |
 | _next template_ | ... | ... | ... |
 
 ## What counts as a template here

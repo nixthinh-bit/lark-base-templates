@@ -25,6 +25,7 @@ Không cần cài gì. Thư mục của mỗi mẫu có ảnh chụp, từ đi�
 | Mẫu | Chạy việc gì | Copy | Chi tiết |
 |---|---|---|---|
 | **Customer Success Hub** | Health theo mức độ dùng, tái ký, doanh thu churn / mở rộng, scorecard thương mại, automation sẵn chạy | [🇬🇧 EN](#) · [🇻🇳 VI](#) | [Mở](templates/customer-success-hub) |
+| **Customer Onboarding Tracker** _(nháp)_ | Từ kickoff tới go-live: milestone theo playbook, task, vướng mắc, thời gian ra giá trị, bàn giao cho CS | [🇬🇧 EN](#) · [🇻🇳 VI](#) | [Mở](templates/customer-onboarding-tracker) |
 | _mẫu tiếp theo_ | ... | ... | ... |
 
 ## Thế nào thì được tính là một mẫu ở đây
